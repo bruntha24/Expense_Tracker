@@ -1,73 +1,91 @@
-# Welcome to your Lovable project
+# Expense Tracker
 
-## Project info
+A modern **Expense Tracker** web application built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**. It allows users to track daily expenses, categorize them, and view insights including totals, averages, and charts.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## Features
 
-There are several ways of editing your application.
+- Add, edit, and delete expenses
+- Categorize expenses (Food, Travel, Utilities, etc.)
+- View insights: highest, lowest, average, top category, last expense
+- Real-time charts for daily spending and category totals
+- Currency conversion with live exchange rates
+- Responsive design for mobile and desktop
+- Dark/light theme toggle
+- Smooth animations with Framer Motion
+- Form validation with React Hook Form
+- Toast notifications using Radix UI & Sonner
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Tech Stack
 
-Changes made via Lovable will be committed automatically to this repo.
+- **Frontend:** React, TypeScript, Vite, Tailwind CSS
+- **State Management & Hooks:** Custom hooks for expenses, theme, and currency
+- **UI Components:** Radix UI (@radix-ui/react-toast`, `@radix-ui/react-tooltip`, `@radix-ui/react-select), Lucide Icons
+- **Charts:** Recharts
+- **Forms:** React Hook Form, Zod for validation
+- **Animations:** Framer Motion
+- **Utilities:** date-fns, class-variance-authority, clsx
+- **Testing:** Vitest, Playwright
 
-**Use your preferred IDE**
+---
+Expense_Tracker/
+├─ public/
+│ └─ expense_tracker.jpg
+├─ src/
+│ ├─ components/
+│ │ ├─ ui/ # UI components (toast, tooltip, select, charts, forms)
+│ │ ├─ ExpenseForm.tsx
+│ │ ├─ ExpenseList.tsx
+│ │ └─ ExpenseInsights.tsx
+│ ├─ hooks/ # Custom hooks (useExpenses, useTheme, useCurrencyRate, useMobile)
+│ ├─ lib/ # Utility functions & constants
+│ ├─ pages/ # Page components (Index, NotFound)
+│ ├─ App.tsx
+│ └─ main.tsx
+├─ vite.config.ts
+├─ tailwind.config.ts
+├─ package.json
+└─ README.md
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
-Follow these steps:
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## Installation
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+1. Clone the repository:
 
-# Step 3: Install the necessary dependencies.
-npm i
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+git clone https://github.com/bruntha24/Expense_Tracker.git
+cd Expense_Tracker
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
 npm run dev
-```
 
-**Edit a file directly in GitHub**
+The app will run at http://localhost:5000 (or your configured port).
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Usage
 
-**Use GitHub Codespaces**
+Open the app in your browser.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Add a new expense with a name, amount, and category.
 
-## What technologies are used for this project?
+View the insights for totals, highest/lowest expenses, average, and category breakdown.
 
-This project is built with:
+Use the currency dropdown to preview expenses in a different currency.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Toggle between light and dark mode using the theme switcher.
 
-## How can I deploy this project?
+Responsive layout works on mobile and desktop devices.
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+Scripts
+npm run dev        # Start development server
 
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## Project Structure
